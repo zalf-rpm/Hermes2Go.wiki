@@ -21,3 +21,6 @@ adapt them carefully by editing the files with a simple text editor.
 
 
 ***
+The code in this repository is a re-write of the original HERMES in Go. 
+It was a goal to keep its behavior as close as possible to the original HERMES. 
+
