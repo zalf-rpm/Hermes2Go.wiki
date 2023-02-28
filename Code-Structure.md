@@ -54,10 +54,10 @@ It is preferable to have measured values...
  
 **Command line arguments**
 * -texture (calculate Ka5 texture)
-* -fc (calulate Field Capacity)
+* -fc (calculate Field Capacity)
 * -wp (calculate Wilting Point)
 * -gpv (calculate Pore Space)
-* -ptf (calculate with Pedo-Transfer Function)
+* -ptf number (calculate with Pedo-Transfer Function (0-4)
 * -bulk (estimate bulk density)
 
 
