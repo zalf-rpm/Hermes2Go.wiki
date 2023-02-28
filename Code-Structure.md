@@ -36,6 +36,8 @@ For batch mode:
 * **-concurrent** _number_ (batch mode - number of concurrent operations)
 * **-lines** _start-end_ (run only some lines,  e.g. 1-1 (runs first line), 40-60, 20-end (use end to run till the end) 
 
+## Other Tools
+
 ### calcHermesBatch
 
 is a tool for cluster usage, it reads a batch file and calculates a distribution over multiple nodes. 
