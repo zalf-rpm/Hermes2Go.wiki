@@ -36,7 +36,35 @@ For batch mode:
 * **-concurrent** _number_ (batch mode - number of concurrent operations)
 * **-lines** _start-end_ (run only some lines,  e.g. 1-1 (runs first line), 40-60, 20-end (use end to run till the end) 
 
+### calcHermesBatch
 
+is a tool for cluster usage, it reads a batch file and calculates a distribution over multiple nodes. 
+
+**Command line arguments**
+* -v (version)
+* -size number (return the size of the list at a given number of nodes)
+* -batch filename (name of the batch file)
+* -list number (return a list of line parameters (to use as -lines 1-20) )
+
+
+### calcSoil
+tool to calculate parameters in soil file with given soil structure and a PTF of choice.
+
+It is preferable to have measured values...
+ 
+**Command line arguments**
+* -texture (calculate Ka5 texture)
+* -fc (calulate Field Capacity)
+* -wp (calculate Wilting Point)
+* -gpv (calculate Pore Space)
+* -ptf (calculate with Pedo-Transfer Function)
+* -bulk (estimate bulk density)
+
+
+
+### verify_project
+
+tool to verify the correct order of harvest and sowing dates. 
 
 
 
